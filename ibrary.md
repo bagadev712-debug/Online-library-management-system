@@ -14,8 +14,6 @@
 
     Given the student is logged into the system.
 
-    And the selected book is available.
-
     When the student requests to issue the book.
 
     Then the system should issue the book successfully and update its availability status.
@@ -36,7 +34,6 @@
 
     Given the librarian is logged into the system.
 
-    And the selected book exists in the system.
 
     When the librarian updates the book status (Available or Issued).
 
