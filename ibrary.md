@@ -1,60 +1,87 @@
-1. Student – Search Books
-   
-   ##**Acceptance critearia**
+#Stackholder
 
-    Given the student is logged into the system.
+Admin
+Student
+Library
+#User Stories
 
-    When the student enters a book title, author name, or ISBN in the search bar.
+##Student
 
-    Then the system should display the matching books with their details and availability status.
+#US:1 As a Student, I want to search a Books so that I find study material easily.
 
-3. Student – Issue a Book
-   
-   ##**Acceptance critearia**
+#US:2 As a Student, I want to request or borrow a book so that I can use it for my studies.
 
-    Given the student is logged into the system.
+##Admin
 
-    When the student requests to issue the book.
+#US:1 As an Admin, I want to log in securely so that I can access and manage the library system.
 
-    Then the system should issue the book successfully and update its availability status.
+#US:2 As an Admin, I want to add new books so that students can access updated study materials.
 
-4. Librarian – Add Books
-   
-##**Acceptance critearia**
+##Library
 
-    Given the librarian is logged into the system.
+#US:1 As a Library, I want to view book borrowing requests so that I can approve or reject student requests.
 
-    When the librarian enters valid book details, such as title, author, ISBN, and quantity.
+#US:2 As a Library, I want to issue books to students so that students can borrow available books.
 
-    Then the system should add the book successfully and display a confirmation message.
+#Acceptance Criteria
 
-5. Librarian – Update Book Status
-   
-##**Acceptance critearia**
+##Student
 
-    Given the librarian is logged into the system.
+#US:1 Given the student is login. When the student search for a book. Then matching books should be display.
 
+#US:2 Given the student is logged in. When the student searches for a book using its title, author, or ISBN. Then matching books should be displayed.
 
-    When the librarian updates the book status (Available or Issued).
+##Admin
 
-    Then the system should update the book status successfully and reflect the changes in the book records.
+#US:1 Given the admin has valid login credentials. When the admin logs into the system. Then the admin dashboard should be displayed.
 
-6. Admin – Manage Users
-7. 
-##**Acceptance critearia**
+US:2 Given the admin is logged in. When the admin views user management. Then the admin should be able to add, update, view, or deactivate student and librarian accounts.
 
-    Given the admin is logged into the system.
+##Library
 
-    When the admin adds, updates, or deletes a user account.
+#US:1 Given the librarian is logged in. When the librarian adds a new book. Then the book should be added to the library catalogue.
 
-    Then the system should save the changes successfully and update the user records.
+#US:2 Given the librarian is logged in. When the librarian updates book information. Then the updated book details should be saved and displayed.#Stackholder
 
-8. Admin – Generate Reports
-   
-##**Acceptance critearia**
+Admin
+Student
+Library
+#User Stories
 
-    Given the admin is logged into the system.
+##Student
 
-    When the admin requests a library usage report.
+#US:1 As a Student, I want to search a Books so that I find study material easily.
 
-    Then the system should generate and display a report containing issued books, available books, registered users, and overdue books.
+#US:2 As a Student, I want to request or borrow a book so that I can use it for my studies.
+
+##Admin
+
+#US:1 As an Admin, I want to log in securely so that I can access and manage the library system.
+
+#US:2 As an Admin, I want to add new books so that students can access updated study materials.
+
+##Library
+
+#US:1 As a Library, I want to view book borrowing requests so that I can approve or reject student requests.
+
+#US:2 As a Library, I want to issue books to students so that students can borrow available books.
+
+#Acceptance Criteria
+
+##Student
+
+#US:1 Given the student is login. When the student search for a book. Then matching books should be display.
+
+#US:2 Given the student is logged in. When the student searches for a book using its title, author, or ISBN. Then matching books should be displayed.
+
+##Admin
+
+#US:1 Given the admin has valid login credentials. When the admin logs into the system. Then the admin dashboard should be displayed.
+
+US:2 Given the admin is logged in. When the admin views user management. Then the admin should be able to add, update, view, or deactivate student and librarian accounts.
+
+##Library
+
+#US:1 Given the librarian is logged in. When the librarian adds a new book. Then the book should be added to the library catalogue.
+
+#US:2 Given the librarian is logged in. When the librarian updates book information. Then the updated book details should be saved and displayed.
